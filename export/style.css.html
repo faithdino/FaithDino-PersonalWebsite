@@ -1,0 +1,209 @@
+<html>
+<head>
+<title>style.css</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #d5b778;}
+.s1 { color: #bcbec4;}
+.s2 { color: #bcbec4;}
+.s3 { color: #bababa;}
+.s4 { color: #bcbec4;}
+.s5 { color: #2aacb8;}
+.s6 { color: #6aab73;}
+.s7 { color: #56a8f5;}
+.s8 { color: #7a7e85;}
+.s9 { color: #cf8e6d;}
+</style>
+</head>
+<body bgcolor="#1e1f22">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+style.css</font>
+</center></td></tr></table>
+<pre><span class="s0">* </span><span class="s2">{</span>
+    <span class="s3">margin</span><span class="s4">: </span><span class="s5">0</span><span class="s2">;</span>
+    <span class="s3">padding</span><span class="s4">: </span><span class="s5">0</span><span class="s2">;</span>
+    <span class="s3">box-sizing</span><span class="s4">: </span><span class="s6">border-box</span><span class="s2">;</span>
+<span class="s2">}</span>
+
+<span class="s0">body </span><span class="s2">{</span>
+    <span class="s3">font-family</span><span class="s4">: </span><span class="s6">&quot;Darker Grotesque&quot;</span><span class="s2">, </span><span class="s6">sans-serif</span><span class="s2">;</span>
+    <span class="s3">font-size</span><span class="s4">: </span><span class="s5">20</span><span class="s6">px</span><span class="s2">;</span>
+    <span class="s3">color</span><span class="s4">: </span><span class="s7">#222</span><span class="s2">;</span>
+<span class="s2">}</span>
+
+<span class="s8">/* HEADER */</span>
+<span class="s0">header </span><span class="s2">{</span>
+    <span class="s3">display</span><span class="s4">: </span><span class="s6">flex</span><span class="s2">;</span>
+    <span class="s3">justify-content</span><span class="s4">: </span><span class="s6">space-between</span><span class="s2">;</span>
+    <span class="s3">align-items</span><span class="s4">: </span><span class="s6">center</span><span class="s2">;</span>
+    <span class="s3">padding</span><span class="s4">: </span><span class="s5">15</span><span class="s6">px </span><span class="s5">40</span><span class="s6">px</span><span class="s2">;</span>
+    <span class="s3">border-bottom</span><span class="s4">: </span><span class="s5">2</span><span class="s6">px solid </span><span class="s0">rgba</span><span class="s2">(</span><span class="s5">204</span><span class="s2">, </span><span class="s5">209</span><span class="s2">, </span><span class="s5">78</span><span class="s2">, </span><span class="s5">0.65</span><span class="s2">);</span>
+    <span class="s3">background-color</span><span class="s4">: </span><span class="s0">rgba</span><span class="s2">(</span><span class="s5">42</span><span class="s2">, </span><span class="s5">72</span><span class="s2">, </span><span class="s5">24</span><span class="s2">, </span><span class="s5">0.07</span><span class="s2">);</span>
+    <span class="s3">position</span><span class="s4">: </span><span class="s6">fixed</span><span class="s2">;</span>
+    <span class="s3">top</span><span class="s4">: </span><span class="s5">0</span><span class="s2">;</span>
+    <span class="s3">width</span><span class="s4">: </span><span class="s5">100</span><span class="s2">%;</span>
+    <span class="s3">z-index</span><span class="s4">: </span><span class="s5">1000</span><span class="s2">;</span>
+    <span class="s3">transition</span><span class="s4">: </span><span class="s6">background-color </span><span class="s5">0.3</span><span class="s6">s ease</span><span class="s2">;</span>
+
+    <span class="s3">transform</span><span class="s4">: </span><span class="s0">translateY</span><span class="s2">(-</span><span class="s5">100</span><span class="s2">%);</span>
+    <span class="s3">animation</span><span class="s4">: </span><span class="s6">slideDown </span><span class="s5">1</span><span class="s6">s ease-out forwards</span><span class="s2">;</span>
+<span class="s2">}</span>
+
+<span class="s9">@keyframes </span><span class="s0">slideDown </span><span class="s2">{</span>
+    <span class="s0">from </span><span class="s2">{</span>
+        <span class="s3">transform</span><span class="s4">: </span><span class="s0">translateY</span><span class="s2">(-</span><span class="s5">100</span><span class="s2">%);</span>
+        <span class="s3">opacity</span><span class="s4">: </span><span class="s5">0</span><span class="s2">;</span>
+    <span class="s2">}</span>
+    <span class="s0">to </span><span class="s2">{</span>
+        <span class="s3">transform</span><span class="s4">: </span><span class="s0">translateY</span><span class="s2">(</span><span class="s5">0</span><span class="s2">);</span>
+        <span class="s3">opacity</span><span class="s4">: </span><span class="s5">1</span><span class="s2">;</span>
+    <span class="s2">}</span>
+<span class="s2">}</span>
+
+<span class="s8">/*40673ED6*/</span>
+<span class="s2">.</span><span class="s0">logo </span><span class="s2">{</span>
+    <span class="s3">width</span><span class="s4">: </span><span class="s5">60</span><span class="s6">px</span><span class="s2">;</span>
+    <span class="s3">height</span><span class="s4">: </span><span class="s5">60</span><span class="s6">px</span><span class="s2">;</span>
+    <span class="s3">border-radius</span><span class="s4">: </span><span class="s5">8</span><span class="s6">px</span><span class="s2">;</span>
+    <span class="s3">background-image</span><span class="s4">: </span><span class="s0">url</span><span class="s2">(</span><span class="s6">&quot;images/icon.png&quot;</span><span class="s2">);</span>
+    <span class="s3">background-size</span><span class="s4">: </span><span class="s6">cover</span><span class="s2">;</span>
+    <span class="s3">background-position</span><span class="s4">: </span><span class="s6">center</span><span class="s2">;</span>
+<span class="s2">}</span>
+
+<span class="s0">nav ul </span><span class="s2">{</span>
+    <span class="s3">list-style</span><span class="s4">: </span><span class="s6">none</span><span class="s2">;</span>
+    <span class="s3">display</span><span class="s4">: </span><span class="s6">flex</span><span class="s2">;</span>
+    <span class="s3">font-family</span><span class="s4">: </span><span class="s6">&quot;Darker Grotesque&quot;</span><span class="s2">, </span><span class="s6">sans-serif</span><span class="s2">;</span>
+    <span class="s3">font-weight</span><span class="s4">: </span><span class="s6">bold</span><span class="s2">;</span>
+    <span class="s3">gap</span><span class="s4">: </span><span class="s5">40</span><span class="s6">px</span><span class="s2">;</span>
+<span class="s2">}</span>
+
+<span class="s0">nav a </span><span class="s2">{</span>
+    <span class="s3">text-decoration</span><span class="s4">: </span><span class="s6">none</span><span class="s2">;</span>
+    <span class="s3">color</span><span class="s4">: </span><span class="s7">#ced34f</span><span class="s2">;</span>
+    <span class="s3">font-size</span><span class="s4">: </span><span class="s5">18</span><span class="s6">px</span><span class="s2">;</span>
+<span class="s2">}</span>
+
+<span class="s0">nav a</span><span class="s4">:</span><span class="s0">hover </span><span class="s2">{</span>
+    <span class="s3">transition</span><span class="s4">: </span><span class="s6">color </span><span class="s5">0.3</span><span class="s6">s ease</span><span class="s2">;</span>
+    <span class="s3">color</span><span class="s4">: </span><span class="s7">#00a6f7</span><span class="s2">;</span>
+<span class="s2">}</span>
+
+<span class="s8">/* FRONT */</span>
+<span class="s2">.</span><span class="s0">front </span><span class="s2">{</span>
+    <span class="s3">height</span><span class="s4">: </span><span class="s5">100</span><span class="s6">vh</span><span class="s2">;</span>
+    <span class="s3">background-image</span><span class="s4">: </span><span class="s0">url</span><span class="s2">(</span><span class="s6">&quot;images/illust4.png&quot;</span><span class="s2">);</span>
+    <span class="s3">background-size</span><span class="s4">: </span><span class="s6">cover</span><span class="s2">;</span>
+    <span class="s3">background-position</span><span class="s4">: </span><span class="s6">center</span><span class="s2">;</span>
+    <span class="s3">display</span><span class="s4">: </span><span class="s6">flex</span><span class="s2">;</span>
+    <span class="s3">align-items</span><span class="s4">: </span><span class="s6">center</span><span class="s2">;</span>
+    <span class="s3">justify-content</span><span class="s4">: </span><span class="s6">center</span><span class="s2">;</span>
+    <span class="s3">flex-direction</span><span class="s4">: </span><span class="s6">column</span><span class="s2">;</span>
+    <span class="s3">text-align</span><span class="s4">: </span><span class="s6">center</span><span class="s2">;</span>
+<span class="s2">}</span>
+
+<span class="s2">.</span><span class="s0">front-content h1 </span><span class="s2">{</span>
+    <span class="s3">line-height</span><span class="s4">: </span><span class="s5">0.75</span><span class="s2">;</span>
+    <span class="s3">font-family</span><span class="s4">: </span><span class="s6">&quot;AngeL Bilsh - Demo&quot;</span><span class="s2">, </span><span class="s6">sans-serif</span><span class="s2">;</span>
+    <span class="s3">font-size</span><span class="s4">: </span><span class="s5">100</span><span class="s6">px</span><span class="s2">;</span>
+    <span class="s3">color</span><span class="s4">: </span><span class="s7">#3185bc</span><span class="s2">;</span>
+    <span class="s3">font-weight</span><span class="s4">: </span><span class="s5">200</span><span class="s2">;</span>
+    <span class="s3">background</span><span class="s4">: </span><span class="s0">linear-gradient</span><span class="s2">(</span><span class="s5">360</span><span class="s6">deg</span><span class="s2">, </span><span class="s7">#215b80</span><span class="s2">, </span><span class="s7">#338ac2</span><span class="s2">);</span>
+    <span class="s3">-webkit-background-clip</span><span class="s4">: </span><span class="s6">text</span><span class="s2">;</span>
+    <span class="s3">-webkit-text-fill-color</span><span class="s4">: </span><span class="s6">transparent</span><span class="s2">;</span>
+<span class="s2">}</span>
+
+<span class="s2">.</span><span class="s0">front-content p </span><span class="s2">{</span>
+    <span class="s3">font-family</span><span class="s4">: </span><span class="s6">&quot;Russel dexter&quot;</span><span class="s2">, </span><span class="s6">sans-serif</span><span class="s2">;</span>
+    <span class="s3">font-size</span><span class="s4">: </span><span class="s5">16</span><span class="s6">px</span><span class="s2">;</span>
+    <span class="s3">font-weight</span><span class="s4">: </span><span class="s5">100</span><span class="s2">;</span>
+    <span class="s3">color</span><span class="s4">: </span><span class="s7">#235f86</span><span class="s2">;</span>
+    <span class="s3">padding-top</span><span class="s4">: </span><span class="s5">15</span><span class="s6">px</span><span class="s2">;</span>
+    <span class="s3">font-style</span><span class="s4">: </span><span class="s6">italic</span><span class="s2">;</span>
+<span class="s2">}</span>
+
+
+<span class="s8">/* ABOUT */</span>
+<span class="s2">.</span><span class="s0">about </span><span class="s2">{</span>
+    <span class="s3">display</span><span class="s4">: </span><span class="s6">flex</span><span class="s2">;</span>
+    <span class="s3">height</span><span class="s4">: </span><span class="s5">100</span><span class="s6">vh</span><span class="s2">;</span>
+    <span class="s3">background-image</span><span class="s4">: </span><span class="s0">url</span><span class="s2">(</span><span class="s6">&quot;images/illust2.png&quot;</span><span class="s2">);</span>
+    <span class="s3">background-size</span><span class="s4">: </span><span class="s6">cover</span><span class="s2">;</span>
+    <span class="s3">background-position</span><span class="s4">: </span><span class="s6">center</span><span class="s2">;</span>
+<span class="s2">}</span>
+
+<span class="s2">.</span><span class="s0">about-left </span><span class="s2">{</span>
+    <span class="s3">flex</span><span class="s4">: </span><span class="s5">1</span><span class="s2">;</span>
+    <span class="s3">padding</span><span class="s4">: </span><span class="s5">85</span><span class="s6">px </span><span class="s5">50</span><span class="s6">px</span><span class="s2">;</span>
+    <span class="s3">display</span><span class="s4">: </span><span class="s6">flex</span><span class="s2">;</span>
+    <span class="s3">flex-direction</span><span class="s4">: </span><span class="s6">column</span><span class="s2">;</span>
+    <span class="s3">justify-content</span><span class="s4">: </span><span class="s6">center</span><span class="s2">;</span>
+<span class="s2">}</span>
+
+<span class="s2">.</span><span class="s0">about-left h2 </span><span class="s2">{</span>
+    <span class="s3">font-family</span><span class="s4">: </span><span class="s6">&quot;Russel dexter&quot;</span><span class="s2">, </span><span class="s6">sans-serif</span><span class="s2">;</span>
+    <span class="s3">font-size</span><span class="s4">: </span><span class="s5">40</span><span class="s6">px</span><span class="s2">;</span>
+    <span class="s3">margin-bottom</span><span class="s4">: </span><span class="s5">16</span><span class="s6">px</span><span class="s2">;</span>
+    <span class="s3">font-weight</span><span class="s4">: </span><span class="s5">200</span><span class="s2">;</span>
+    <span class="s3">color</span><span class="s4">: </span><span class="s7">#1c6391</span><span class="s2">;</span>
+<span class="s2">}</span>
+
+<span class="s2">.</span><span class="s0">about-left p </span><span class="s2">{</span>
+    <span class="s3">line-height</span><span class="s4">: </span><span class="s5">1.6</span><span class="s2">;</span>
+    <span class="s3">margin-bottom</span><span class="s4">: </span><span class="s5">16</span><span class="s6">px</span><span class="s2">;</span>
+    <span class="s3">font-weight</span><span class="s4">: </span><span class="s5">575</span><span class="s2">;</span>
+    <span class="s3">color</span><span class="s4">: </span><span class="s7">#153850</span><span class="s2">;</span>
+<span class="s2">}</span>
+
+<span class="s2">.</span><span class="s0">about-right </span><span class="s2">{</span>
+    <span class="s3">flex</span><span class="s4">: </span><span class="s5">1</span><span class="s2">;</span>
+    <span class="s3">overflow</span><span class="s4">: </span><span class="s6">hidden</span><span class="s2">;</span>
+<span class="s2">}</span>
+
+<span class="s2">.</span><span class="s0">about-right img </span><span class="s2">{</span>
+    <span class="s3">width</span><span class="s4">: </span><span class="s5">100</span><span class="s2">%;</span>
+    <span class="s3">height</span><span class="s4">: </span><span class="s5">100</span><span class="s2">%;</span>
+    <span class="s3">object-fit</span><span class="s4">: </span><span class="s6">cover</span><span class="s2">;</span>
+    <span class="s3">border-radius</span><span class="s4">: </span><span class="s5">2</span><span class="s6">rem </span><span class="s5">0 0 2</span><span class="s6">rem</span><span class="s2">;</span>
+<span class="s2">}</span>
+
+<span class="s8">/* FOOTER */</span>
+<span class="s0">footer </span><span class="s2">{</span>
+    <span class="s3">text-align</span><span class="s4">: </span><span class="s6">center</span><span class="s2">;</span>
+    <span class="s3">padding</span><span class="s4">: </span><span class="s5">7</span><span class="s6">px</span><span class="s2">;</span>
+    <span class="s3">background-color</span><span class="s4">: </span><span class="s0">hsl</span><span class="s2">(</span><span class="s5">98</span><span class="s2">, </span><span class="s5">50</span><span class="s2">%, </span><span class="s5">19</span><span class="s2">%);</span>
+    <span class="s3">color</span><span class="s4">: </span><span class="s7">#222</span><span class="s2">;</span>
+<span class="s2">}</span>
+<span class="s0">footer p</span><span class="s2">{</span>
+    <span class="s3">font-size</span><span class="s4">: </span><span class="s5">16</span><span class="s6">px</span><span class="s2">;</span>
+    <span class="s3">display</span><span class="s4">: </span><span class="s6">inline-flex</span><span class="s2">;</span>
+    <span class="s3">align-items</span><span class="s4">: </span><span class="s6">center</span><span class="s2">;</span>
+    <span class="s3">justify-content</span><span class="s4">: </span><span class="s6">center</span><span class="s2">;</span>
+    <span class="s3">gap</span><span class="s4">: </span><span class="s5">8</span><span class="s6">px</span><span class="s2">;</span>
+    <span class="s3">font-size</span><span class="s4">: </span><span class="s5">16</span><span class="s6">px</span><span class="s2">;</span>
+    <span class="s3">color</span><span class="s4">: </span><span class="s7">#a8b156</span><span class="s2">;</span>
+    <span class="s3">font-weight</span><span class="s4">: </span><span class="s6">bold</span><span class="s2">;</span>
+<span class="s2">}</span>
+<span class="s2">.</span><span class="s0">email-icon </span><span class="s2">{</span>
+    <span class="s3">width</span><span class="s4">: </span><span class="s5">18</span><span class="s6">px</span><span class="s2">;</span>
+    <span class="s3">height</span><span class="s4">: </span><span class="s5">18</span><span class="s6">px</span><span class="s2">;</span>
+    <span class="s3">display</span><span class="s4">: </span><span class="s6">block</span><span class="s2">;</span>
+    <span class="s3">object-fit</span><span class="s4">: </span><span class="s6">contain</span><span class="s2">;</span>
+<span class="s2">}</span>
+
+<span class="s9">@media </span><span class="s2">(</span><span class="s3">max-width</span><span class="s4">: </span><span class="s5">768</span><span class="s6">px</span><span class="s2">) {</span>
+    <span class="s2">.</span><span class="s0">about </span><span class="s2">{</span>
+        <span class="s3">flex-direction</span><span class="s4">: </span><span class="s6">column</span><span class="s2">;</span>
+        <span class="s3">height</span><span class="s4">: </span><span class="s6">auto</span><span class="s2">;</span>
+    <span class="s2">}</span>
+
+    <span class="s2">.</span><span class="s0">about-right img </span><span class="s2">{</span>
+        <span class="s3">border-radius</span><span class="s4">: </span><span class="s5">0</span><span class="s2">;</span>
+        <span class="s3">height</span><span class="s4">: </span><span class="s6">auto</span><span class="s2">;</span>
+    <span class="s2">}</span>
+<span class="s2">}</span>
+</pre>
+</body>
+</html>
